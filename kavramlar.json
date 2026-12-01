@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını sunucuların IP adreslerine çeviren sistemdir. Böylece IP numaralarını ezberlemek zorunda kalmayız.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasındaki istek ve cevap alışverişinin kurallarını belirleyen protokoldür.",
+    "ornek": "Bir sayfayı açtığınızda tarayıcı sunucuya GET isteği gönderir, sunucu da sayfayı cevap olarak yollar."
+  },
+  {
+    "id": 3,
+    "terim": "Durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun isteğe verdiği cevabın sonucunu gösteren üç haneli sayıdır. 200 başarılı, 404 bulunamadı, 500 sunucu hatası demektir.",
+    "ornek": "Var olmayan bir adresi açınca karşınıza çıkan 404 sayfası."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişiklikleri zaman içinde kaydeden sürüm kontrol sistemidir. İstediğimiz eski sürüme geri dönebiliriz.",
+    "ornek": "Ödev dosyasını bozduğunuzda bir önceki çalışan sürüme geri dönmek."
+  },
+  {
+    "id": 5,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Git depolarını internette saklayan ve başkalarıyla paylaşmayı sağlayan platformdur.",
+    "ornek": "Projenizi GitHub'a yükleyip bağlantısını hocaya göndermek."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Yaptığımız değişikliklerin açıklama notuyla birlikte Git geçmişine kaydedilmesidir.",
+    "ornek": "README dosyasını yazıp 'README eklendi' mesajıyla commit atmak."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic Tag",
+    "hafta": 5,
+    "tanim": "İçeriğin ne işe yaradığını anlatan HTML etiketleridir. Tarayıcılar ve arama motorları sayfayı bu sayede daha iyi anlar.",
+    "ornek": "Sayfanın üst kısmı için <header>, menü için <nav> kullanmak."
+  },
+  {
+    "id": 8,
+    "terim": "CSS seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "Hangi HTML elemanına stil uygulanacağını belirleyen ifadedir. Etiket, sınıf veya id ile seçim yapılabilir.",
+    "ornek": ".kart seçicisi, sınıfı kart olan tüm elemanların görünümünü değiştirir."
+  },
+  {
+    "id": 9,
+    "terim": "Kutu modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "Her HTML elemanının içerik, iç boşluk, kenarlık ve dış boşluktan oluşan bir kutu gibi ele alınmasıdır.",
+    "ornek": "Bir hediye paketi düşünün: hediye içerik, koli dolgusu padding, kutu border, kutular arası mesafe margin."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML sayfasını ağaç yapısında nesneler olarak tutmasıdır. JavaScript bu ağaca erişip sayfayı değiştirebilir.",
+    "ornek": "Bir düğmeye basınca sayfadaki başlığın metninin değişmesi."
+  },
+  {
+    "id": 11,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Kullanıcının sayfada yaptığı tıklama, yazma gibi hareketlerdir. JavaScript bu hareketleri dinleyip tepki verebilir.",
+    "ornek": "Arama kutusuna her harf yazıldığında listenin süzülmesi."
+  },
+  {
+    "id": 12,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Belirli bir işi yapan ve istediğimiz zaman tekrar tekrar çağırabildiğimiz kod bloğudur.",
+    "ornek": "Tarif gibidir: bir kez yazarsınız, her istediğinizde aynı yemeği yaparsınız."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi anahtar-değer çiftleriyle yazan, insanın da makinenin de kolay okuduğu hafif bir veri formatıdır.",
+    "ornek": "Bir kavram kartının terim, hafta ve tanım bilgilerini kavramlar.json içinde tutmak."
+  },
+  {
+    "id": 14,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Bir yazılımın başka yazılımlarla konuşmasını sağlayan arayüzdür. Veri istemenin kurallarını belirler.",
+    "ornek": "Restoranda garson gibidir: siparişi mutfağa iletir, yemeği size getirir."
+  },
+  {
+    "id": 15,
+    "terim": "Asenkron programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Uzun süren bir işin cevabını beklerken programın durmayıp diğer işlere devam etmesidir. fetch ve Promise bu yapıyla çalışır.",
+    "ornek": "Çayı demlenmeye bırakıp beklerken masayı hazırlamak."
+  },
+  {
+    "id": 16,
+    "terim": "Frontend framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 9,
+    "tanim": "Arayüz geliştirmeyi düzenli ve hızlı yapmak için hazır kurallar ve araçlar sunan kod çatısıdır. Angular, Vue ve React örnektir.",
+    "ornek": "Sıfırdan duvar örmek yerine hazır prefabrik bir yapıyla başlamak."
+  },
+  {
+    "id": 17,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün tekrar kullanılabilen bağımsız parçasıdır. Kendi görünümü ve davranışı vardır.",
+    "ornek": "Sözlük sitesindeki her kavram kartı aynı bileşenin farklı verilerle çoğaltılmasıdır."
+  },
+  {
+    "id": 18,
+    "terim": "SPA",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Tek bir HTML sayfasının yüklenip sonraki içeriğin JavaScript ile değiştirildiği web uygulamasıdır. Sayfa baştan yenilenmez.",
+    "ornek": "Bir menüye tıklayınca sayfanın yanıp sönmeden içeriğinin değişmesi."
+  }
+]
