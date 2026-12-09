@@ -120,5 +120,45 @@
     "hafta": 9,
     "tanim": "Arayüzün tekrar kullanılabilen bağımsız olması.",
     "ornek": "Sözlük sitesindeki her kavram kartı aynı bileşenin farklı verilerle çoğaltılmasıdır."
+  },
+  {
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": " web sayfasının içeriğinin sunucu yerine kullanıcının tarayıcısın da JavaScript çalıştırılarak oluşturulması yöntemidir.",
+    "ornek": "Boş gelen sayfanın, veriler çekildikten sonra tarayıcıda doldurulması."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Her istekte HTML'in sunucuda hazırlanıp tarayıcıya gönderilmesidir.",
+    "ornek": "Bir finans sayfasının her yenilemede güncel verilerle sunucuda üretilip tarayıcıya iletilmesi."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "HTML sayfalarının yayınlanmadan önce bir kez oluşturulup hazır dosya olarak sunulmasıdır.",
+    "ornek": "Bir şirket kütüphanesinin kullanım kılavuzunun derleme anında hazır HTML sayfalarına çevrilmesi."
+  },
+  {
+    "id": 19,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucunun gönderdiği HTML elemanlarının tarayıcıda çalışan JavaScript ile eşleştirilip durum yönetimi gibi özellikler kazanmasıdır.",
+    "ornek": "Önce görünen bir düğmenin, JavaScript yüklenince tıklanabilir olması."
+  },
+  {
+    "id": 20,
+    "terim": "Metaframework",
+    "ingilizce": "Metaframework",
+    "hafta": 10,
+    "tanim": "Temel arayüz kütüphanelerinin üzerine dosya tabanlı yönlendirme sunucu uç noktaları ve hibrit render yetenekleri inşa eden üst seviye bir yapıdır.",
+    "ornek": "React üzerine kurulu Next.js, Vue üzerine kurulu Nuxt."
   }
 ]
