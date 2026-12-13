@@ -147,3 +147,9 @@ button:hover {
   border-top: 1px dashed #bcccdc;
   padding-top: .6rem;
 }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
