@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+  background: #f4f6f8;
+  color: #1f2933;
+}
+
+.sayfa {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+
+header,
+footer {
+  background: #123c5a;
+  color: #fff;
+  padding: 1.25rem;
+  border: 2px solid #0b2638;
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 #0b2638;
+}
+
+footer {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+header h1 {
+  margin: 1.25rem 0 .5rem;
+  font-size: 1.7rem;
+}
+
+header p {
+  margin: .25rem 0;
+}
+
+.ust-satir {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .75rem;
+}
+
+.depo {
+  background: #ffe8b3;
+  color: #123c5a;
+  border-radius: 6px;
+  padding: .3rem .8rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.depo:hover {
+  background: #fff;
+}
+
+
+.arac-cubugu,
+.arama,
+.haftalar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+
+.arac-cubugu {
+  padding: 1rem 0;
+  gap: 1rem;
+}
+
+input,
+button {
+  font: inherit;
+  padding: .4rem .75rem;
+  border: 1px solid #627d98;
+  border-radius: 6px;
+}
+
+button {
+  background: #fff;
+  color: #123c5a;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #123c5a;
+  color: #fff;
+}
+
+
+.kartlar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+
+.kart {
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+  overflow-wrap: anywhere;
+}
+
+.kart h2 {
+  margin: 0 0 .5rem;
+  font-size: 1.25rem;
+  color: #123c5a;
+}
+
+.ingilizce {
+  display: block;
+  font-size: .9rem;
+  font-weight: normal;
+  font-style: italic;
+  color: #52606d;
+}
+
+.etiket {
+  display: inline-block;
+  margin: 0;
+  padding: .1rem .6rem;
+  border-radius: 999px;
+  background: #ffe8b3;
+  color: #6b4200;
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.ornek {
+  border-top: 1px dashed #bcccdc;
+  padding-top: .6rem;
+}
