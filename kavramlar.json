@@ -5,14 +5,14 @@
     "ingilizce": "Domain Name System",
     "hafta": 3,
     "tanim": "Dns olmasaydı alan adları yani ip ler yani 193.27.200.45 gibi sayıları sürekli bilmemiz gerekirdi.",
-    "ornek": "Mesela bizim kendi üniversitemizin sitesine girerken ilk önce dns sorugusu yapar."
+    "ornek": "Mesela bizim kendi üniversitemizin sitesine girerken ilk önce dns sorgusu yapar."
   },
   {
     "id": 2,
     "terim": "HTTP",
     "ingilizce": "Hypertext Transfer Protocol",
     "hafta": 3,
-    "tanim": "Tarayıcı ve sunucu arasında birbirlerini anlaması için olluşturulan bir dil.",
+    "tanim": "Tarayıcı ve sunucu arasında birbirlerini anlaması için oluşturulan bir dil.",
     "ornek": "Bir sayfayı açtığınızda tarayıcı sunucuya GET isteği gönderir, sunucu da sayfayı cevap olarak yollar."
   },
   {
@@ -127,7 +127,7 @@
     "ingilizce": "Client-Side Rendering",
     "hafta": 10,
     "tanim": " web sayfasının içeriğinin sunucu yerine kullanıcının tarayıcısın da JavaScript çalıştırılarak oluşturulması yöntemidir.",
-    "ornek": "Boş gelen sayfanın, veriler çekildikten sonra tarayıcıda doldurulması."
+    "ornek": "Boş gelen sayfanın veriler çekildikten sonra tarayıcıda doldurulması."
   },
   {
     "id": 17,
@@ -159,6 +159,46 @@
     "ingilizce": "Metaframework",
     "hafta": 10,
     "tanim": "Temel arayüz kütüphanelerinin üzerine dosya tabanlı yönlendirme sunucu uç noktaları ve hibrit render yetenekleri inşa eden üst seviye bir yapıdır.",
-    "ornek": "React üzerine kurulu Next.js, Vue üzerine kurulu Nuxt."
+    "ornek": "React üzerine kurulu Next.js Vue üzerine kurulu Nuxt."
+  },
+  {
+    "id": 21,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Uygulamanın sunucuda çalışan, veriyi ve iş iletişimini yöneten bir yazılım kavramı.",
+    "ornek": "Giriş bölümündeki şifrenin sunucuda kontrol edilmesi."
+  },
+  {
+    "id": 22,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript kodunu tarayıcı dışında, sunucuda ağ uygulamalarını çalıştırmayı sağlayan kavram.",
+    "ornek": "Express ile basit bir web sunucusu yazmak."
+  },
+  {
+    "id": 23,
+    "terim": "ASP.NET Core",
+    "ingilizce": "ASP.NET Core",
+    "hafta": 11,
+    "tanim": "C# ile web uygulaması ve API geliştirmeye yarayan backend frameworküdür.",
+    "ornek": "Bir şirket listesini JSON olarak döndüren bir API yazmak."
+  },
+  {
+    "id": 24,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 11,
+    "tanim": "Verilerin düzenli ve kalıcı biçimde saklandığı, sorgulanabildiği, güncellenebildiği bir yazılım sistemidir.",
+    "ornek": "Araç bilgilerini SQL Server tablosunda tutulması."
+  },
+  {
+    "id": 25,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "Kaynaklara URL'ler ve HTTP metotlarıyla erişilen ve düzenlenen bir API tasarım sistemidir.",
+    "ornek": "GET kavramlar isteğiyle kavram listesinin alınması."
   }
 ]
