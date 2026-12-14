@@ -200,5 +200,45 @@
     "hafta": 11,
     "tanim": "Kaynaklara URL'ler ve HTTP metotlarıyla erişilen ve düzenlenen bir API tasarım sistemidir.",
     "ornek": "GET kavramlar isteğiyle kavram listesinin alınması."
+  },
+    {
+    "id": 26,
+    "terim": "Medya sorgusu",
+    "ingilizce": "Media Query",
+    "hafta": 5,
+    "tanim": "Web sayfasında ekran genişliği, yönünü ve özelliklerini ayarlamamıza sağlayan bir CSS yapısıdır.",
+    "ornek": "Bilgisayarlarda birden fazla sütün olarak görünmesi ama telefonlarda tek sütün olarak görünmesi."
+  },
+  {
+    "id": 27,
+    "terim": "querySelector",
+    "ingilizce": "querySelector",
+    "hafta": 6,
+    "tanim": "CSS seçicisi kullanarak sayfada olan HTML elamanını JavaScript ile bulmamızı sağlayan bir yapıdır.",
+    "ornek": "document.querySelector(\"#arama\") ile arama kutusunu seçmek."
+  },
+  {
+    "id": 28,
+    "terim": "createElement",
+    "ingilizce": "createElement",
+    "hafta": 6,
+    "tanim": "Sayfanın kendi kaynak kodunda henüz olmayan bir HTML elemanını JavaScript ile oluşturmaya yarayan bir yapıdır.",
+    "ornek": "Her kavram için document.createElement(\"article\") ile yeni bir kart yapmak."
+  },
+  {
+    "id": 29,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcının sayfayı yeniden yükelemeye ihtiyaç duymadan bir adrese hemen bir istek gönderip veriyi yani cevabı alamasını sağlayan bir JavaScript fonksiyonudur.",
+    "ornek": "fetch(\"kavramlar.json\") ile kavram listesini sunucudan çekmek."
+  },
+  {
+    "id": 30,
+    "terim": "async/await",
+    "ingilizce": "async/await",
+    "hafta": 7,
+    "tanim": "Zaman alan ve sonucu hemen belli olmayan işlerin sonucunu beklerken karmaşılığını ve düzgünce okunmasını sağlayan düzgün bir sırayla yazmamızı sağlayan bir yazım şeklidir.",
+    "ornek": "await fetch(...) satırında veri gelene kadar fonksiyonun beklemesi."
   }
 ]
