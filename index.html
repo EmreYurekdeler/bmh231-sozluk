@@ -7,6 +7,7 @@
   <title>BMH231 Kavram Sözlüğü – Emre Yürekdeler</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
 </head>
 <body>
   <div class="sayfa">
@@ -25,69 +26,21 @@
       <input type="search" id="arama" placeholder="Örn. DNS">
     </div>
     <div class="haftalar">
-      <button type="button">Tümü</button>
-      <button type="button">Hafta 3</button>
-      <button type="button">Hafta 4</button>
-      <button type="button">Hafta 5</button>
-      <button type="button">Hafta 6</button>
-      <button type="button">Hafta 7</button>
-      <button type="button">Hafta 8</button>
-      <button type="button">Hafta 9</button>
-      <button type="button">Hafta 10</button>
-      <button type="button">Hafta 11</button>
+      <button type="button" data-hafta="tumu" class="secili">Tümü</button>
+      <button type="button" data-hafta="3">Hafta 3</button>
+      <button type="button" data-hafta="4">Hafta 4</button>
+      <button type="button" data-hafta="5">Hafta 5</button>
+      <button type="button" data-hafta="6">Hafta 6</button>
+      <button type="button" data-hafta="7">Hafta 7</button>
+      <button type="button" data-hafta="9">Hafta 9</button>
+      <button type="button" data-hafta="10">Hafta 10</button>
+      <button type="button" data-hafta="11">Hafta 11</button>
     </div>
   </nav>
 
-  <main class="kartlar">
-    <article class="kart">
-      <h2>DNS <span class="ingilizce" lang="en">Domain Name System</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>Dns olmasaydı alan adları yani ip ler yani 193.27.200.45 gibi sayıları sürekli bilmemiz gerekirdi.</p>
-      <p class="ornek"><strong>Örnek:</strong> Mesela bizim kendi üniversitemizin sitesine girerken ilk önce dns sorgusu yapar.</p>
-    </article>
-    <article class="kart">
-      <h2>HTTP <span class="ingilizce" lang="en">Hypertext Transfer Protocol</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>Tarayıcı ve sunucu arasında birbirlerini anlaması için oluşturulan bir dil.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir sayfayı açtığınızda tarayıcı sunucuya GET isteği gönderir, sunucu da sayfayı cevap olarak yollar.</p>
-    </article>
-    <article class="kart">
-      <h2>Git <span class="ingilizce" lang="en">Git</span></h2>
-      <p class="etiket">Hafta 4</p>
-      <p>Dosyalardaki değişiklikleri zaman içinde kaydeden bir sistem, istedğimiz zaman içerikleri filan değiştirebiliriz.</p>
-      <p class="ornek"><strong>Örnek:</strong> Ödev dosyasını bozduğunuzda bir önceki çalışan sürüme geri dönmek.</p>
-    </article>
-    <article class="kart">
-      <h2>Semantik etiket <span class="ingilizce" lang="en">Semantic Tag</span></h2>
-      <p class="etiket">Hafta 5</p>
-      <p>Anlatılmak istenenin ne olduğunu anlatan HTML etiketidir. Arama motorları filan bu sayede daha iyi anlar.</p>
-      <p class="ornek"><strong>Örnek:</strong> Sayfanın üst kısmı için &lt;header&gt;, menü için &lt;nav&gt; kullanmak.</p>
-    </article>
-    <article class="kart">
-      <h2>DOM <span class="ingilizce" lang="en">Document Object Model</span></h2>
-      <p class="etiket">Hafta 6</p>
-      <p>Tarayıcının HTML sayfasını ağaç yapısında nesneler olarak tutmasıdır.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir düğmeye basınca sayfadaki başlığın metninin değişmesi.</p>
-    </article>
-    <article class="kart">
-      <h2>JSON <span class="ingilizce" lang="en">JavaScript Object Notation</span></h2>
-      <p class="etiket">Hafta 7</p>
-      <p>Verileri hem insanların hemde makinelerin daha rahat okumalaranı sağlayan bir yöntem.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir kavram kartının terim, hafta ve tanım bilgilerini kavramlar.json içinde tutmak.</p>
-    </article>
-    <article class="kart">
-      <h2>SSG <span class="ingilizce" lang="en">Static Site Generation</span></h2>
-      <p class="etiket">Hafta 10</p>
-      <p>HTML sayfalarının yayınlanmadan önce bir kez oluşturulup hazır dosya olarak sunulmasıdır.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir şirket kütüphanesinin kullanım kılavuzunun derleme anında hazır HTML sayfalarına çevrilmesi.</p>
-    </article>
-    <article class="kart">
-      <h2>REST API <span class="ingilizce" lang="en">Representational State Transfer API</span></h2>
-      <p class="etiket">Hafta 11</p>
-      <p>Kaynaklara URL'ler ve HTTP metotlarıyla erişilen ve düzenlenen bir API tasarım sistemidir.</p>
-      <p class="ornek"><strong>Örnek:</strong> GET kavramlar isteğiyle kavram listesinin alınması.</p>
-    </article>
-  </main>
+  <p id="durum" class="durum" aria-live="polite">Kavramlar yükleniyor...</p>
+
+  <main id="kartlar" class="kartlar"></main>
 
   <footer>
     <p>BMH231 Web Programlama · 16008125075 · 2026</p>
