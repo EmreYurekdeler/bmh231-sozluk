@@ -166,3 +166,9 @@ input:focus-visible {
 .durum.hata {
   color: #b42318;
 }
+
+.haftalar button.secili {
+  background: #123c5a;
+  color: #fff;
+  font-weight: 600;
+}
