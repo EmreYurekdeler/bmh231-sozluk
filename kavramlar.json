@@ -4,7 +4,7 @@
     "terim": "DNS",
     "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "Dns olmasaydı alan adları yani ip ler yani 193.27.200.45 gibi sayıları sürekli bilmemiz gerekirdi.",
+    "tanim": "Dns olmasaydı alan adları yani ip ler yani 193.27.200.45 gibi sayıları sürekli bilmemiz gerekirdii, bilgisayarın anladığı ip adresine çeviren bir sistemdir.",
     "ornek": "Mesela bizim kendi üniversitemizin sitesine girerken ilk önce dns sorgusu yapar."
   },
   {
@@ -12,7 +12,7 @@
     "terim": "HTTP",
     "ingilizce": "Hypertext Transfer Protocol",
     "hafta": 3,
-    "tanim": "Tarayıcı ve sunucu arasında birbirlerini anlaması için oluşturulan bir dil.",
+    "tanim": "Tarayıcı ve sunucu arasında birbirlerini anlaması için oluşturulan bir dildir.",
     "ornek": "Bir sayfayı açtığınızda tarayıcı sunucuya GET isteği gönderir, sunucu da sayfayı cevap olarak yollar."
   },
   {
