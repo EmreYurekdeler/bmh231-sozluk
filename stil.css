@@ -172,3 +172,57 @@ input:focus-visible {
   color: #fff;
   font-weight: 600;
 }
+
+.tema-dugmesi {
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+}
+
+.tema-dugmesi:hover {
+  background: #fff;
+  color: #123c5a;
+}
+
+body.koyu {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+body.koyu .kart {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+body.koyu .kart h2 {
+  color: #93c5fd;
+}
+
+body.koyu .ingilizce {
+  color: #94a3b8;
+}
+
+body.koyu .durum {
+  color: #cbd5e1;
+}
+
+body.koyu .durum.hata {
+  color: #fca5a5;
+}
+
+body.koyu input,
+body.koyu .haftalar button {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+body.koyu .haftalar button.secili,
+body.koyu .haftalar button:hover {
+  background: #93c5fd;
+  color: #0f172a;
+}
+
+body.koyu .ornek {
+  border-top-color: #475569;
+}

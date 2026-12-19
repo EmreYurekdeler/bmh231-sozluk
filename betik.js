@@ -4,6 +4,7 @@ const kartKutusu = document.querySelector("#kartlar");
 const durumYazisi = document.querySelector("#durum");
 const aramaKutusu = document.querySelector("#arama");
 const haftaDugmeleri = document.querySelectorAll(".haftalar button");
+const temaDugmesi = document.querySelector("#tema-dugmesi");
 
 
 let kavramlar = [];
@@ -117,6 +118,12 @@ haftaDugmeleri.forEach(function (dugme) {
 
     listeyiGuncelle();
   });
+});
+
+
+temaDugmesi.addEventListener("click", function () {
+  const koyuMu = document.body.classList.toggle("koyu");
+  temaDugmesi.textContent = koyuMu ? "☀️ Açık tema" : "🌙 Koyu tema";
 });
 
 
